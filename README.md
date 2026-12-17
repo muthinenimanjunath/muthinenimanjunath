@@ -9,23 +9,24 @@ needs one. Most of my work so far has been with healthcare and business data.
 - 🌐 Portfolio: [muthinenimanjunath.github.io/portfolio](https://muthinenimanjunath.github.io/portfolio/)
 - 📫 [LinkedIn](https://www.linkedin.com/in/manjunath-muthineni/) · [muthinenimanjunath@gmail.com](mailto:muthinenimanjunath@gmail.com)
 
-## What I've built
+## Projects
 
-**[U.S. Hospital Financial Performance (2011–2022)](https://github.com/muthinenimanjunath/hospital-provider-cost-analysis)**
-I led a five-person capstone team and handled the data integration. I merged 12 years of CMS cost
-reports with Census, BLS and USDA data into 75,870 hospital-years, built the Power BI dashboards,
-predicted profit margin and charity care with a leakage-aware split, grouped hospitals into six
-types with K-Means, and put it all in a Flask app.
+**[U.S. Hospital Financial Performance (2011–2022)](https://github.com/muthinenimanjunath/hospital-provider-cost-analysis)** · capstone, team of 5
+I led the team and owned the data integration: merging 12 years of CMS cost reports with Census,
+BLS and USDA data into 75,870 hospital-years. With that dataset, the team built Power BI dashboards,
+models for profit margin and charity care (with a leakage-aware split), K-Means hospital segments,
+and a Flask app.
 *Python · pandas · Power BI · scikit-learn · Flask*
 
-**[SepsiSense: ICU Sepsis Risk Prediction](https://github.com/muthinenimanjunath/sepsis_prediction)**
-I built a 94,444-stay dataset from MIMIC-IV with SQL on BigQuery, ran 10 hypothesis tests and
-compared 7 classifiers (best ROC-AUC 0.79). Missing a sepsis case is worse than a false alarm, so I
-tuned for recall (0.78) and let the app's user set the decision threshold.
+**[SepsiSense: ICU Sepsis Risk Prediction](https://github.com/muthinenimanjunath/sepsis_prediction)** · team of 4
+We built a 94,444-stay dataset from MIMIC-IV with SQL on BigQuery, ran 10 hypothesis tests,
+compared 7 classifiers (best ROC-AUC 0.79) and tuned for recall, because a missed sepsis case is worse
+than a false alarm. My part was the correlation analysis, the Random Forest and Gradient Boosting
+models, and three of the hypothesis tests.
 *SQL · BigQuery · SciPy · scikit-learn · CatBoost · Flask*
 
-**[Online Retail Data Pipeline & Web App](https://github.com/muthinenimanjunath/python-group-2-project)**
-I cleaned about 540,000 e-commerce transactions with pandas, loaded them into SQLite and built a
+**[Online Retail Data Pipeline & Web App](https://github.com/muthinenimanjunath/python-group-2-project)** · group project
+We cleaned about 540,000 e-commerce transactions with pandas, loaded them into SQLite and built a
 Flask app to browse and search them.
 *pandas · SQLite · Flask*
 
