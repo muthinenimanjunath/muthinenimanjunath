@@ -30,9 +30,19 @@ We cleaned about 540,000 e-commerce transactions with pandas, loaded them into S
 Flask app to browse and search them.
 *pandas · SQLite · Flask*
 
+**[Job Application Pipeline](https://github.com/muthinenimanjunath/job-apply-bot)** · personal project, solo
+A Python tool I built for my own job search. It pulls new postings from the public job-board APIs of
+6 platforms (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday), scores each one 0–100
+against my CV with a breakdown I can explain, and tracks every application in SQLite. A stats report
+shows the application funnel and the skills employers ask for that I don't list yet, and everything
+exports to CSV for Power BI. It fills application forms with Playwright for me to review, and stops at
+any CAPTCHA. 33 tests run on every push with GitHub Actions.
+*Python · REST APIs · SQLite · Playwright · pytest · GitHub Actions*
+
 ## Tools I use
 
 - **Analysis:** Python (pandas, NumPy, SciPy), SQL (BigQuery, SQLite), Jupyter
 - **Visualization & BI:** Power BI, matplotlib, seaborn
 - **Machine learning:** scikit-learn, XGBoost, LightGBM, CatBoost
+- **Automation:** REST APIs, Playwright, pytest, GitHub Actions
 - **Delivery:** Flask, Git & GitHub
