@@ -25,7 +25,7 @@ than a false alarm. My part was the correlation analysis, the Random Forest and 
 models, and three of the hypothesis tests.
 *SQL · BigQuery · SciPy · scikit-learn · CatBoost · Flask*
 
-**[Online Retail Data Pipeline & Web App](https://github.com/muthinenimanjunath/python-group-2-project)** · group project
+**[Online Retail Data Pipeline & Web App](https://github.com/muthinenimanjunath/online-retail-data-pipeline)** · group project
 We cleaned about 540,000 e-commerce transactions with pandas, loaded them into SQLite and built a
 Flask app to browse and search them.
 *pandas · SQLite · Flask*
